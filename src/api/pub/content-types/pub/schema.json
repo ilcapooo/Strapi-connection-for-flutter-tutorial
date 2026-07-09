@@ -4,7 +4,8 @@
   "info": {
     "singularName": "pub",
     "pluralName": "pubs",
-    "displayName": "Pubs"
+    "displayName": "Pubs",
+    "description": ""
   },
   "options": {
     "draftAndPublish": true
@@ -18,17 +19,21 @@
       "type": "string"
     },
     "picture": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
       "allowedTypes": [
         "images",
         "files",
         "videos",
         "audios"
-      ],
-      "type": "media",
-      "multiple": false
+      ]
     },
     "avgPrice": {
       "type": "decimal"
+    },
+    "rating": {
+      "type": "integer"
     }
   }
 }

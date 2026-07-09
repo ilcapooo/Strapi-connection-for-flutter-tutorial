@@ -368,6 +368,7 @@ export interface ApiPubPub extends Schema.CollectionType {
     singularName: 'pub';
     pluralName: 'pubs';
     displayName: 'Pubs';
+    description: '';
   };
   options: {
     draftAndPublish: true;
@@ -377,6 +378,7 @@ export interface ApiPubPub extends Schema.CollectionType {
     address: Attribute.String;
     picture: Attribute.Media<'images' | 'files' | 'videos' | 'audios'>;
     avgPrice: Attribute.Decimal;
+    rating: Attribute.Integer;
     createdAt: Attribute.DateTime;
     updatedAt: Attribute.DateTime;
     publishedAt: Attribute.DateTime;

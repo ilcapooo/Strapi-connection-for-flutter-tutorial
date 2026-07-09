@@ -13,8 +13,10 @@ module.exports = createCoreService('api::pub.pub', ({ strapi }) =>({
         var sortOption;
         if(order=='name'){
             sortOption={name: 'asc'}
-        }else{
+        }else if(order=="price"){
             sortOption={avgPrice: 'asc'}
+        }else{
+            sortOption={rating: 'desc'}
         }
         
         return await strapi.entityService.findMany('api::pub.pub', {
